@@ -1,0 +1,7 @@
+{
+  "name": "@dip/image-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Service A - accepts uploads and publishes jobs to RabbitMQ (branch 2)",
+  "type": "module"
+}

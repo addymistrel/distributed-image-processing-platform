@@ -1,0 +1,7 @@
+{
+  "name": "@dip/web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "React + Vite + shadcn/ui frontend (branch 5)",
+  "type": "module"
+}

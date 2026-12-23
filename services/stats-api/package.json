@@ -1,0 +1,7 @@
+{
+  "name": "@dip/stats-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Service C - job statistics and Prometheus metrics (branch 4)",
+  "type": "module"
+}

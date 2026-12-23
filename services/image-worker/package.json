@@ -1,0 +1,7 @@
+{
+  "name": "@dip/image-worker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Service B - consumes jobs and processes images with sharp (branch 3)",
+  "type": "module"
+}
